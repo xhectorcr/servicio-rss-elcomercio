@@ -1,0 +1,8 @@
+bin/
+obj/
+*.user
+*.vs/
+*.swp
+*.DS_Store
+*.vscode/
+*.env

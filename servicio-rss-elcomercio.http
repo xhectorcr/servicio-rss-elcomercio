@@ -1,0 +1,6 @@
+@servicio_rss_elcomercio_HostAddress = http://localhost:5149
+
+GET {{servicio_rss_elcomercio_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

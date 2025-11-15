@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "servicio-rss-elcomercio", "servicio-rss-elcomercio.csproj", "{60635806-2A9B-44E4-6AF1-058213FB2099}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{60635806-2A9B-44E4-6AF1-058213FB2099}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60635806-2A9B-44E4-6AF1-058213FB2099}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60635806-2A9B-44E4-6AF1-058213FB2099}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60635806-2A9B-44E4-6AF1-058213FB2099}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {22B9AF88-3B2A-45A0-ADE5-85D8B071B9BC}
+	EndGlobalSection
+EndGlobal
